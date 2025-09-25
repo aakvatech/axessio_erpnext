@@ -141,7 +141,8 @@ after_migrate = "axessio_erpnext.overrides.run_after_migrate"
 override_doctype_class = {
 	"HD Ticket": "axessio_erpnext.overrides.CustomHDTicket",
 	"Maintenance Visit": "axessio_erpnext.overrides.CustomMaintenanceVisit",
-    
+    "Business Letter": "axessio_erpnext.overrides.CustomBusinessLetter",
+    # "Lead": "axessio.overrides.CustomLead"
 }
 
 # Document Events
