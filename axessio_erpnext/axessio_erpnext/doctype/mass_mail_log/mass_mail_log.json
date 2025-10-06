@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-06 18:10:58.233353",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "template",
+  "column_break_xoqv",
+  "log_type",
+  "section_break_cpyr",
+  "leases",
+  "section_break_vxxy",
+  "parent_property",
+  "child_properties"
+ ],
+ "fields": [
+  {
+   "fieldname": "template",
+   "fieldtype": "Link",
+   "label": "Template",
+   "options": "Business Letter Template"
+  },
+  {
+   "fieldname": "column_break_xoqv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "log_type",
+   "fieldtype": "Select",
+   "label": "Log Type",
+   "options": "Lease Log\nProperty Log"
+  },
+  {
+   "fieldname": "section_break_vxxy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval: doc.log_type == \"Property Log\"",
+   "fieldname": "parent_property",
+   "fieldtype": "Data",
+   "label": "Parent Property"
+  },
+  {
+   "depends_on": "eval: doc.log_type == \"Property Log\"",
+   "fieldname": "child_properties",
+   "fieldtype": "Table",
+   "label": "Child Properties",
+   "options": "Child Property Table"
+  },
+  {
+   "fieldname": "section_break_cpyr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval: doc.log_type == \"Lease Log\"",
+   "fieldname": "leases",
+   "fieldtype": "Table",
+   "label": "Leases",
+   "options": "Lease Table"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-06 18:25:35.244986",
+ "modified_by": "Administrator",
+ "module": "Axessio Erpnext",
+ "name": "Mass Mail Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
