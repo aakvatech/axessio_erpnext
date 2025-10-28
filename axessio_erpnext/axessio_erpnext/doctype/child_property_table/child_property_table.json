@@ -12,6 +12,7 @@
   {
    "fieldname": "child_property",
    "fieldtype": "Link",
+   "in_list_view": 1,
    "label": "Child Property",
    "options": "Property"
   }
@@ -20,7 +21,7 @@
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2025-10-06 22:27:22.257436",
+ "modified": "2025-10-28 01:00:45.356406",
  "modified_by": "Administrator",
  "module": "Axessio Erpnext",
  "name": "Child Property Table",

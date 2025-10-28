@@ -12,6 +12,7 @@
   {
    "fieldname": "lease",
    "fieldtype": "Link",
+   "in_list_view": 1,
    "label": "Lease",
    "options": "Lease"
   }
@@ -20,7 +21,7 @@
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2025-10-06 22:27:49.202798",
+ "modified": "2025-10-28 01:00:30.642638",
  "modified_by": "Administrator",
  "module": "Axessio Erpnext",
  "name": "Lease Table",
