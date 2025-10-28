@@ -12,7 +12,9 @@
   "leases",
   "section_break_vxxy",
   "parent_property",
-  "child_properties"
+  "child_properties",
+  "section_break_ncia",
+  "business_letters"
  ],
  "fields": [
   {
@@ -38,8 +40,9 @@
   {
    "depends_on": "eval: doc.log_type == \"Property Log\"",
    "fieldname": "parent_property",
-   "fieldtype": "Data",
-   "label": "Parent Property"
+   "fieldtype": "Link",
+   "label": "Parent Property",
+   "options": "Property"
   },
   {
    "depends_on": "eval: doc.log_type == \"Property Log\"",
@@ -57,12 +60,22 @@
    "fieldtype": "Table",
    "label": "Leases",
    "options": "Lease Table"
+  },
+  {
+   "fieldname": "section_break_ncia",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "business_letters",
+   "fieldtype": "Table",
+   "label": "Business Letters",
+   "options": "Business Letter Log"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-10-15 20:02:58.373900",
+ "modified": "2025-10-28 02:17:36.232552",
  "modified_by": "Administrator",
  "module": "Axessio Erpnext",
  "name": "Mass Mail Log",

@@ -1,0 +1,47 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-27 22:43:27.998838",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "business_letter",
+  "column_break_vnnh",
+  "review_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "business_letter",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Business Letter",
+   "options": "Business Letter"
+  },
+  {
+   "fieldname": "column_break_vnnh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "business_letter.custom_review_status",
+   "fieldname": "review_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Review Status",
+   "options": "\nPending Review\nReviewed"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-28 01:45:08.328287",
+ "modified_by": "Administrator",
+ "module": "Axessio Erpnext",
+ "name": "Business Letter Log",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
