@@ -92,12 +92,12 @@ doctype_list_js = {"Issue" : "public/js/issue_list.js",
 # ------------
 
 # before_install = "axessio_erpnext.install.before_install"
-# after_install = "axessio_erpnext.install.after_install"
+# after_install = "axessio_erpnext.custom_fields.create_custom_fields"
 after_migrate = "axessio_erpnext.overrides.run_after_migrate"
 # Uninstallation
 # ------------
 
-# before_uninstall = "axessio_erpnext.uninstall.before_uninstall"
+# before_uninstall = "axessio_erpnext.custom_fields.delete_custom_fields"
 # after_uninstall = "axessio_erpnext.uninstall.after_uninstall"
 
 # Integration Setup
