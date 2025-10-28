@@ -8,7 +8,9 @@
   "purchase_order_section",
   "send_purchase_order_notification",
   "purchase_order_email_subject",
-  "purchase_order_email_template"
+  "purchase_order_email_template",
+  "repeat_header",
+  "repeat_footer"
  ],
  "fields": [
   {
@@ -31,13 +33,25 @@
    "fieldname": "purchase_order_email_template",
    "fieldtype": "Small Text",
    "label": "Purchase Order Email Template"
+  },
+  {
+   "default": "0",
+   "fieldname": "repeat_header",
+   "fieldtype": "Check",
+   "label": "Repeat Header"
+  },
+  {
+   "default": "0",
+   "fieldname": "repeat_footer",
+   "fieldtype": "Check",
+   "label": "Repeat Footer"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2025-08-01 09:43:34.285719",
+ "modified": "2025-10-26 13:59:56.099243",
  "modified_by": "Administrator",
  "module": "Axessio Erpnext",
  "name": "Axessio Settings",
