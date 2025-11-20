@@ -8,11 +8,11 @@
 <article itemscope itemtype="http://schema.org/BlogPosting">
 	<div>
 		<h6 class='text-muted'>{{ _("By") }} {{ author }} {{ _("on") }} {{ frappe.format_date(creation) }}</h6>
-		<span class="indicator {{ level_class }}">{{ level }}</span>
+		<span class="indicator {{ level_class }}">{{ _(level) }}</span>
 	</div>
 
 	<div class="from-markdown my-4" itemprop="articleBody">
-		{{ content }}
+		{{ _(content) }}
 	</div>
 
 	<p><br><a href="/{{ category.route }}" class='text-muted small'>
