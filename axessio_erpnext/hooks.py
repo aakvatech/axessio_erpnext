@@ -10,6 +10,8 @@ app_license = "mit"
 
 # required_apps = []
 
+boot_session = "axessio_erpnext.api.add_custom_boot_data"
+
 # Each item in the list will be shown as an app in the apps page
 # add_to_apps_screen = [
 # 	{
@@ -249,4 +251,3 @@ ignore_links_on_delete = ["Property", "Employee"]
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-
