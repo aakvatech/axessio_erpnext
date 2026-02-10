@@ -3,11 +3,11 @@ frappe.ui.form.on("Issue",{
     refresh : function(frm){
         cur_frm.add_custom_button(__("Create Purchase Order"), function(){
             frm.trigger("create_purchase_order")
-        },"Issue Actions")
+        }, __("Issue Actions"))
 
         cur_frm.add_custom_button(__("Create Maintenance Visit"), function(){
             frm.trigger("create_maintenance_visit")
-        },"Issue Actions")
+        }, __("Issue Actions"))
     },
 
 	custom_lease: function(frm) {
