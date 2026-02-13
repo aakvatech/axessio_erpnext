@@ -96,11 +96,13 @@ doctype_list_js = {"Issue" : "public/js/issue_list.js",
 # before_install = "axessio_erpnext.install.before_install"
 # after_install = "axessio_erpnext.custom_fields.create_custom_fields"
 after_install = [
-    "axessio_erpnext.utils.create_custom_fields.execute"
+    "axessio_erpnext.utils.create_custom_fields.execute",
+    "axessio_erpnext.utils.create_property_setter.execute"
 ]
 
 after_migrate = [
     "axessio_erpnext.utils.create_custom_fields.execute",
+    "axessio_erpnext.utils.create_property_setter.execute",
     "axessio_erpnext.overrides.run_after_migrate"
 ]
 
